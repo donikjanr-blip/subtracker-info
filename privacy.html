@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Политика конфиденциальности — SubTracker</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      max-width: 760px;
+      margin: 48px auto;
+      padding: 0 20px;
+      line-height: 1.6;
+      color: #1f2937;
+    }
+    h1 { margin-bottom: 8px; }
+    .meta { color: #6b7280; margin-bottom: 24px; }
+    nav a { margin-right: 16px; color: #2563eb; text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+    hr { border: 0; border-top: 1px solid #e5e7eb; margin: 28px 0; }
+  </style>
+</head>
+<body>
+  <h1>Политика конфиденциальности</h1>
+  <div class="meta">Приложение SubTracker (пакет <code>com.example.subtracker</code>)</div>
+
+  <nav>
+    <a href="./index.html">Главная</a>
+    <a href="./privacy.html">Политика конфиденциальности</a>
+    <a href="./terms.html">Условия использования</a>
+  </nav>
+
+  <hr />
+
+  <p>Настоящая Политика конфиденциальности описывает, как приложение <strong>SubTracker</strong> обрабатывает данные при учёте подписок и синхронизации с Google Drive.</p>
+
+  <h2>1. Какие данные обрабатываются</h2>
+  <ul>
+    <li>Данные о подписках (название, стоимость, валюта, дата списания, период, группа/категория и история изменений).</li>
+    <li>Настройки приложения (язык интерфейса, тема оформления, параметры уведомлений и локальные курсы валют).</li>
+    <li>Данные учётной записи Google, необходимые для авторизации и привязки синхронизации к вашему аккаунту.</li>
+  </ul>
+
+  <h2>2. Использование Google Drive и область доступа <code>drive.appdata</code></h2>
+  <ul>
+    <li>Приложение запрашивает область доступа <code>https://www.googleapis.com/auth/drive.appdata</code> для создания и обновления файла резервной копии в скрытой служебной папке приложения (<code>appDataFolder</code>) на вашем личном Google Диске.</li>
+    <li>Приложение не запрашивает доступ ко всем вашим файлам и папкам на Google Диске — только к собственным данным приложения в <code>appDataFolder</code>.</li>
+  </ul>
+
+  <h2>3. Хранение и передача данных третьим лицам</h2>
+  <ul>
+    <li>Данные хранятся локально на устройстве пользователя и синхронизируются с личным Google Диском пользователя.</li>
+    <li>Разработчик не продаёт, не передаёт в аренду и не передаёт данные ваших подписок сторонним рекламным сетям или брокерам данных.</li>
+  </ul>
+
+  <h2>4. Управление данными и отзыв доступа</h2>
+  <ul>
+    <li>Вы можете изменять или удалять подписки и данные прямо в приложении.</li>
+    <li>Вы можете в любой момент отозвать доступ <strong>SubTracker</strong> к своему Google-аккаунту в настройках безопасности аккаунта Google.</li>
+  </ul>
+</body>
+</html>
